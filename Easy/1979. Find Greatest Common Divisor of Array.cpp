@@ -11,6 +11,8 @@
   The largest number in nums is 10.
   The greatest common divisor of 2 and 10 is 2.
 */
+
+// Solution
 #include <algorithm>
 class Solution {
 public:
